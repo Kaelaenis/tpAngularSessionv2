@@ -1,1 +1,15 @@
-<p>session works!</p>
+<h1>Session Component</h1>
+
+<div class="container col-md-4">
+    <h2>Ajouter un Article</h2>
+    <div class="row">
+        <input type="number" placeholder="Reference" [(ngModel)]="ref" class="form-control mb-2" #refInput>
+        <input type="text" placeholder="Marque" [(ngModel)]="marque" class="form-control mb-2" #marqueInput>
+        <input type="number" placeholder="Prix" [(ngModel)]="prix" class="form-control mb-2" #prixInput>
+    </div>
+    <div class="row">
+        <button (click)="add()" class="btn btn-primary mb-2">Add Article</button>
+        <button (click)="save()" class="btn btn-success">Save Articles</button>
+    </div>
+</div>
+

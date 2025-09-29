@@ -1,0 +1,21 @@
+<p>articles works!</p>
+
+<div class="container col-md-6">
+    <h2>Liste des Articles</h2>
+    <table class="table table-striped">
+        <thead>
+            <tr>
+                <th>Reference</th>
+                <th>Marque</th>
+                <th>Prix</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr *ngFor="let article of articles">
+                <td>{{article.ref}}</td>
+                <td>{{article.marque}}</td>
+                <td>{{article.prix}} €</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
